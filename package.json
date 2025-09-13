@@ -1,0 +1,26 @@
+{
+  "name": "atv1",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "cypress:run:headed": "cypress run --headed",
+    "test": "cypress run",
+    "test:chrome": "cypress run --browser chrome",
+    "test:firefox": "cypress run --browser firefox"
+  },
+  "keywords": [
+    "cypress",
+    "e2e",
+    "testing",
+    "gmail",
+    "google"
+  ],
+  "author": "",
+  "license": "ISC",
+  "description": "Projeto de testes E2E para login no Gmail usando Cypress",
+  "devDependencies": {
+    "cypress": "^15.2.0"
+  }
+}

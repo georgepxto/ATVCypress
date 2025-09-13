@@ -1,0 +1,28 @@
+{
+  "users": {
+    "validUser": {
+      "email": "test-user@gmail.com",
+      "password": "ValidPassword123!"
+    },
+    "invalidUser": {
+      "email": "invalid@gmail.com",
+      "password": "wrongpassword"
+    },
+    "emptyUser": {
+      "email": "",
+      "password": ""
+    }
+  },
+  "selectors": {
+    "emailField": "#identifierId",
+    "passwordField": "input[name=\"Passwd\"]",
+    "nextButton": "#identifierNext",
+    "passwordNextButton": "#passwordNext",
+    "errorMessage": "[data-a11y-tooltip-text], .LXRPh, [jsname=\"B34EJ\"]",
+    "forgotPasswordLink": "[jsname=\"gF1MMc\"]"
+  },
+  "urls": {
+    "loginPage": "/signin",
+    "gmailPage": "https://mail.google.com"
+  }
+}
